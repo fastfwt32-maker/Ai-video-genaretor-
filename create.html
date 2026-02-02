@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>Studio | استوديو الإبداع</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="studio-body">
+    <div class="studio-container">
+        <aside class="sidebar">
+            <div class="tool-icon active" title="السيناريو"><i class="fas fa-file-alt"></i></div>
+            <div class="tool-icon" title="الصور"><i class="fas fa-image"></i></div>
+            <div class="tool-icon" title="الصوت"><i class="fas fa-volume-up"></i></div>
+            <div class="tool-icon" title="الإعدادات"><i class="fas fa-cog"></i></div>
+        </aside>
+
+        <main class="editor-main">
+            <div id="video-preview-container">
+                </div>
+
+            <div class="timeline-area">
+                <div class="timeline-controls">
+                    <button id="add-scene"><i class="fas fa-plus"></i> إضافة مشهد</button>
+                    <button id="render-btn" class="btn-render">
+                        <i class="fas fa-rocket"></i> تصدير الفيديو النهائي
+                    </button>
+                </div>
+                <div id="timeline-editor">
+                    </div>
+            </div>
+        </main>
+
+        <section class="ai-panel">
+            <h3>مساعد الذكاء الاصطناعي</h3>
+            <div id="prompt-box-container">
+                </div>
+            <div id="generation-status"></div>
+        </section>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>

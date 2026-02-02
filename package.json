@@ -1,0 +1,6 @@
+"scripts": {
+  "start": "node server.js",
+  "worker:image": "node image.worker.js",
+  "worker:render": "node render.worker.js",
+  "dev": "nodemon server.js"
+}

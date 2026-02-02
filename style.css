@@ -1,0 +1,45 @@
+:root {
+    --primary: #8a2be2;
+    --accent: #00f2fe;
+    --bg-dark: #0f0c29;
+    --glass: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+    color: white;
+    font-family: 'Cairo', sans-serif;
+}
+
+.gradient-text {
+    background: linear-gradient(to right, var(--primary), var(--accent));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.btn-render {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    border: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(255, 65, 108, 0.4);
+}
+
+.btn-render:hover {
+    transform: scale(1.05);
+}
+
+/* تصميم الـ Timeline */
+#timeline-editor {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+    overflow-x: auto;
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+}
